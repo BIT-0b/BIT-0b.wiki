@@ -1,2 +1,2 @@
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/0.10_%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82.jpg/1491px-0.10_%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg)
